@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+whisper
+torch
+moviepy
+ffmpeg-python
+scenedetect
+google-api-python-client
+transformers
+ftfy
+regex
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
